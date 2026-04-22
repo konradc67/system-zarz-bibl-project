@@ -55,8 +55,9 @@ Aby przygotować gotową paczkę instalacyjną (np. .exe dla Windows lub .deb dl
 
 ```Bash
 npm run make
-Gotowe pliki zostaną wygenerowane w folderze out/.
 ```
+Gotowe pliki zostaną wygenerowane w folderze out/.
+
 📜 Skrypty
 
 npm start – Uruchamia backend i frontend w trybie deweloperskim.
